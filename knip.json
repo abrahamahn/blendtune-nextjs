@@ -3,7 +3,7 @@
   "entry": [
     "main/apps/server/src/main.ts",
     "main/apps/web/src/main.tsx",
-    "main/apps/web/vite.config.ts",
+    "main/apps/web/vite.config.mts",
     "main/apps/web/postcss.config.js",
     "infra/ecosystem.bslt.config.js",
     "scripts/*.ts",

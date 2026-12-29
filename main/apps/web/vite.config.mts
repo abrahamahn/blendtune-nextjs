@@ -1,4 +1,4 @@
-// main/apps/web/vite.config.ts
+// main/apps/web/vite.config.mts
 /**
  * Vite config for the Blendtune SPA (mirrors bslt's apps/web: explicit alias table,
  * /api dev proxy to the Fastify server, repo-root public/ assets).
@@ -8,11 +8,11 @@ import path from 'node:path';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-const repo = (...p: string[]) => path.resolve(__dirname, '../../..', ...p);
+const repo = (...p: string[]) => path.resolve(import.meta.dirname, '../../..', ...p);
 
 export default defineConfig({
   // Explicit root so the app builds the same whether vite runs here or from the repo root.
-  root: __dirname,
+  root: import.meta.dirname,
   plugins: [react()],
   publicDir: repo('public'),
   resolve: {

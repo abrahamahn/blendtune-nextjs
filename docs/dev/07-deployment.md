@@ -42,7 +42,7 @@ it directly.
 ### Prerequisites
 
 1. DigitalOcean droplet with SSH access
-2. Node.js 24 and the pinned pnpm 10.26.2 on the build workstation
+2. Node.js 24 and the pinned pnpm 12.31.0 on the build workstation
 3. PostgreSQL (reachable from the droplet)
 4. Droplet-hosted public audio/images at `https://blendtune.com/media`
 5. SMTP credentials (transactional email)
